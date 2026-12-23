@@ -32,3 +32,6 @@ const auto=()=>{clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)
 p.forEach((e,k)=>e.onclick=()=>{ir(k);auto()});
 d.addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});d.addEventListener('touchend',e=>{const m=e.changedTouches[0].clientX-x;if(Math.abs(m)>40){ir(n+(m<0?1:-1));auto()}});
 setTimeout(auto,lado*2500)});
+
+// tarjetas de servicios: abren su pestaña
+$$('[data-pest]').forEach(a=>a.addEventListener('click',()=>{const t=document.querySelectorAll(a.getAttribute('href')+' [role=tab]')[a.dataset.pest];t&&t.click()}));

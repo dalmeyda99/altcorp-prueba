@@ -111,3 +111,6 @@ footer{border-top:1px solid var(--l);padding:36px 0 90px;font-size:14px;color:va
 
 /* acceso a Arma tu web */
 .arma-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--n);color:#fff;border-radius:28px;padding:36px 44px}.arma-cta p{opacity:.8}.arma-cta .btn{background:#fff;color:var(--n)}#arma{padding-top:0}
+
+.serv a:not([href]){cursor:default;transform:none}
+.grupos{display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:center}.grupos h3{font-size:18px;margin-bottom:14px}@media(max-width:760px){.grupos{grid-template-columns:1fr}}
