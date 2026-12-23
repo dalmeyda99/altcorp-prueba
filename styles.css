@@ -116,3 +116,5 @@ footer{border-top:1px solid var(--l);padding:36px 0 90px;font-size:14px;color:va
 .grupos{display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:center}.grupos h3{font-size:18px;margin-bottom:14px}@media(max-width:760px){.grupos{grid-template-columns:1fr}}
 
 .paseo .m1,.paseo .m2{background:none}
+
+.hero2 .civ .pista img.lam{object-position:50% 30%}.hero2 .civ .pista img:nth-child(4),.hero2 .civ .pista img:nth-child(5){object-position:45% 45%}
