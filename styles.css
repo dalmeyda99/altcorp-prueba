@@ -108,3 +108,6 @@ footer{border-top:1px solid var(--l);padding:36px 0 90px;font-size:14px;color:va
 /* juego */
 #juego{text-align:center}.como{color:var(--g);margin:-14px 0 20px}.jg{max-width:360px;margin:0 auto}#marca{font-weight:700;margin-bottom:8px}.lienzo{position:relative}#obra-juego{display:block;width:100%;aspect-ratio:360/460;border-radius:18px;border:1px solid var(--l);cursor:pointer;touch-action:manipulation;user-select:none}#soltar{margin-top:14px;width:100%;border:0;cursor:pointer;font-family:inherit;font-size:16px;touch-action:manipulation}
 #fin{position:absolute;left:8%;right:8%;top:26%;background:#fff;border-radius:16px;padding:22px 16px;box-shadow:0 20px 44px #0b1f4440;display:flex;flex-direction:column;align-items:center;gap:8px}#fin[hidden]{display:none}#fin-txt{font-size:22px;font-weight:800}
+
+/* acceso a Arma tu web */
+.arma-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--n);color:#fff;border-radius:28px;padding:36px 44px}.arma-cta p{opacity:.8}.arma-cta .btn{background:#fff;color:var(--n)}#arma{padding-top:0}

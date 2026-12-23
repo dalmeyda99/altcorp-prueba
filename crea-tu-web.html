@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arma tu web | ALTCORP</title>
+<meta name="description" content="Elige una plantilla, pon los datos de tu negocio y mira cómo quedaría tu página web.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="crea.css"></head>
+<body><header><div class="w"><a class="logo" href="index.html"><img src="img/logo.png" alt="" width="36" height="36">ALTCORP</a><a class="btn sm line" href="index.html">Volver</a></div></header>
+<main class="w arma">
+<h1>Arma tu web</h1>
+<p class="sub">Tres pasos y ves cómo quedaría. Nosotros la desarrollamos.</p>
+<ol class="pasos" id="pasos"><li>Plantilla</li><li>Tus datos</li><li>Envíala</li></ol>
+<div class="mesa">
+<div class="controles">
+<section class="paso" data-p="0"><h2>¿Cuál te gusta?</h2><div class="plantillas" id="plantillas"></div></section>
+<form class="paso" data-p="1" hidden onsubmit="return false"><h2>Cuéntanos de tu negocio</h2>
+<label>Nombre del negocio<input name="nombre" maxlength="30" autocomplete="organization"></label>
+<label>Título o frase principal<input name="titulo" maxlength="60"></label>
+<label>Celular o WhatsApp<input name="fono" inputmode="tel" maxlength="15" autocomplete="tel"></label>
+<label>Dirección o distrito<input name="lugar" maxlength="50"></label>
+<label>Horario<input name="horario" maxlength="40"></label>
+<label>Lo que ofreces (separa con comas)<input name="items" maxlength="80"></label>
+<fieldset><legend>Color</legend><div id="colores"></div></fieldset></form>
+<section class="paso" data-p="2" hidden><h2>¡Tu web está lista para enviar!</h2><p>Se abrirá WhatsApp con tus datos. Envía el mensaje y te respondemos con la propuesta.</p><p class="nota">Es un modelo de referencia: el diseño final lo ajustamos contigo.</p><a class="btn" id="enviar" target="_blank" rel="noopener">Enviar por WhatsApp</a></section>
+<div class="nav-pasos"><button type="button" class="btn line" id="atras">Atrás</button><button type="button" class="btn" id="seguir">Siguiente</button></div>
+</div>
+<div class="vista"><p class="nota">Así se vería en un celular</p><div class="cel"><div class="maqueta" id="mini" aria-live="polite">
+<div class="m-top"><b id="v-nombre"></b><span>☰</span></div>
+<div class="m-hero"><img id="v-foto" alt=""><h3 id="v-titulo"></h3><span class="m-btn">Escríbenos</span></div>
+<div class="m-sec"><h4 id="v-seccion"></h4><div class="m-items" id="v-items"></div></div>
+<div class="m-pie"><p>📍 <span id="v-lugar"></span></p><p>🕒 <span id="v-horario"></span></p><p>📱 <span id="v-fono"></span></p></div>
+</div></div></div>
+</div></main>
+<script src="crea.js"></script></body></html>
